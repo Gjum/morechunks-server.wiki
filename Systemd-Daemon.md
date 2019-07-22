@@ -1,4 +1,7 @@
-To run MoreChunks as a systemd service, put this in `/lib/systemd/system/morechunks.service`:
+This page gives some help on running MoreChunks as a systemd service.
+
+Create the `morechunks` user and give it permissions to the `/opt/morechunks-server` directory.
+Then put this in `/lib/systemd/system/morechunks.service`:
 
 ```ini
 # MoreChunks systemd service by github.com/AngrySoundTech
